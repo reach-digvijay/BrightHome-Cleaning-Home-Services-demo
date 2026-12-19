@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightHome Cleaning | Professional Home Cleaning Services</title>
+  <meta name="description" content="BrightHome Cleaning — professional, reliable, and affordable home and office cleaning services. Request your free cleaning quote today." />
+
+  <!-- Favicon (inline SVG sparkle) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231769AA' d='M12 2l2.1 5.7L20 10l-5.9 2.3L12 18l-2.1-5.7L4 10l5.9-2.3z'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Accessibility: skip link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============ A. NAVIGATION BAR ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="BrightHome Cleaning — Home">
+        <svg class="nav__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5 12 3l9 7.5"/>
+          <path d="M5 9.5V21h14V9.5"/>
+          <path d="M16.5 3.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z" fill="currentColor" stroke="none"/>
+        </svg>
+        <span class="nav__logo-text">BrightHome <span>Cleaning</span></span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+        <li><a href="#about" class="nav__link">About Us</a></li>
+        <li><a href="#reviews" class="nav__link">Reviews</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#quote" class="btn btn--primary nav__cta">Get a Free Quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ B. HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="hero__badge">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><path d="M12 2l2.1 5.7L20 10l-5.9 2.3L12 18l-2.1-5.7L4 10l5.9-2.3z"/></svg>
+            Professional Home &amp; Office Cleaning
+          </span>
+          <h1>Enjoy a <span class="text-accent">Spotless Home</span> Without the Stress.</h1>
+          <p class="hero__subtitle">Professional, reliable, and affordable cleaning services to give you more time for the things that matter.</p>
+          <div class="hero__actions">
+            <a href="#quote" class="btn btn--primary btn--lg">Get a Free Quote</a>
+            <a href="#services" class="btn btn--outline btn--lg">Explore Our Services</a>
+          </div>
+          <ul class="hero__trust">
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              Reliable Cleaning Professionals
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              Flexible Scheduling
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              Customer-Focused Service
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+            alt="Bright, spotless modern living room after a professional home cleaning"
+            width="1000" height="667" fetchpriority="high" />
+          <div class="hero__card">
+            <span class="hero__card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>
+            <div>
+              <strong>Trusted Cleaning Service</strong>
+              <span>Friendly • Reliable • Flexible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ C. SERVICES SECTION ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">What We Do</span>
+          <h2>Our Cleaning Services</h2>
+          <p>From everyday cleaning to detailed deep cleans, we help keep your space looking its best.</p>
+        </div>
+
+        <div class="services__grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+            </div>
+            <h3>Regular Home Cleaning</h3>
+            <p>Keep your home fresh and tidy with scheduled cleaning services tailored to your needs.</p>
+            <a href="#quote" class="service-card__link" data-service="Regular Home Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>
+            </div>
+            <h3>Deep Cleaning</h3>
+            <p>A detailed cleaning service that focuses on those hard-to-reach areas and overlooked spaces.</p>
+            <a href="#quote" class="service-card__link" data-service="Deep Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18"/><path d="M4 10v7a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-7"/><path d="M9 6c0-1.2 1-1.6 1-3M14 6c0-1.2 1-1.6 1-3"/></svg>
+            </div>
+            <h3>Kitchen Cleaning</h3>
+            <p>Keep your kitchen spotless with careful cleaning of countertops, surfaces, appliances, and more.</p>
+            <a href="#quote" class="service-card__link" data-service="Kitchen Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V5a2 2 0 0 1 4 0"/><path d="M7 18l-1 3M17 18l1 3"/></svg>
+            </div>
+            <h3>Bathroom Cleaning</h3>
+            <p>Enjoy a fresh and hygienic bathroom with thorough cleaning of sinks, showers, tiles, and fixtures.</p>
+            <a href="#quote" class="service-card__link" data-service="Bathroom Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/><path d="M14 8h4l3 4v4a1 1 0 0 1-1 1h-1"/><path d="M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+            <h3>Move-In / Move-Out Cleaning</h3>
+            <p>Make moving easier with a detailed cleaning service designed to prepare your property for its next chapter.</p>
+            <a href="#quote" class="service-card__link" data-service="Move-In / Move-Out Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></svg>
+            </div>
+            <h3>Office Cleaning</h3>
+            <p>Maintain a clean, organised, and welcoming workplace for employees and visitors.</p>
+            <a href="#quote" class="service-card__link" data-service="Office Cleaning">Request a Quote
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <p class="services__note reveal">Every space is different — quotes are tailored to your property size and requirements.</p>
+      </div>
+    </section>
+
+    <!-- ============ D. HOW IT WORKS SECTION ============ -->
+    <section class="section how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Simple Process</span>
+          <h2>Getting a Cleaner Home Is Easy</h2>
+          <p>Three simple steps to a fresher, cleaner space.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step__number" aria-hidden="true">01</div>
+            <h3>Request a Free Quote</h3>
+            <p>Tell us about your cleaning needs using our simple quote request form.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__number" aria-hidden="true">02</div>
+            <h3>Get Your Cleaning Plan</h3>
+            <p>We'll review your requirements and contact you to discuss a suitable cleaning plan and estimate.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__number" aria-hidden="true">03</div>
+            <h3>Enjoy a Cleaner Home</h3>
+            <p>Our cleaning team will take care of the agreed cleaning tasks so you can enjoy your refreshed space.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ E. ABOUT US SECTION ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+            alt="Cleaning professional carefully wiping a kitchen surface"
+            width="800" height="533" loading="lazy" />
+        </div>
+        <div class="about__content reveal">
+          <span class="section-label">About Us</span>
+          <h2>Cleaning Homes. Building Trust.</h2>
+          <p>At BrightHome Cleaning, we believe everyone deserves a clean and comfortable space. Our goal is to make home and workplace cleaning easier through dependable service, attention to detail, and a customer-first approach.</p>
+          <p>Whether you need regular home cleaning, a detailed deep clean, or help preparing a property for moving, we're here to help you find the right cleaning solution.</p>
+
+          <ul class="about__highlights">
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><strong>Attention to Detail</strong><span>Careful, thorough cleaning in every corner.</span></div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><strong>Flexible Cleaning Plans</strong><span>Services shaped around your schedule and needs.</span></div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><strong>Friendly Customer Support</strong><span>Helpful, responsive communication at every step.</span></div>
+            </li>
+          </ul>
+
+          <a href="#quote" class="btn btn--primary">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. SERVICE AREAS SECTION ============ -->
+    <section class="section areas" id="areas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Service Areas</span>
+          <h2>Proudly Serving Your Neighbourhood</h2>
+          <p>Looking for reliable cleaning services nearby? Get in touch to check availability in your area.</p>
+        </div>
+
+        <ul class="areas__grid reveal">
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Model Town</li>
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Civil Lines</li>
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Sarabha Nagar</li>
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Dugri</li>
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Pakhowal Road</li>
+          <li class="area-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>BRS Nagar</li>
+        </ul>
+
+        <div class="areas__cta reveal">
+          <p>Not sure if we cover your location? Contact us and we'll be happy to help.</p>
+          <a href="#quote" class="btn btn--primary">Check Service Availability</a>
+          <small>Sample service areas shown for demonstration purposes.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ G. CUSTOMER REVIEWS SECTION ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Testimonials</span>
+          <h2>What Our Customers Say</h2>
+          <p>Building trust, one clean home at a time.</p>
+        </div>
+
+        <div class="reviews__grid">
+          <figure class="review-card reveal">
+            <div class="review-card__stars" role="img" aria-label="Rated 5 out of 5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <blockquote>"Really happy with the cleaning service. Everything looked fresh and organised. The booking process was easy too!"</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar avatar--blue" aria-hidden="true">PS</span>
+              <span>Priya S.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <div class="review-card__stars" role="img" aria-label="Rated 5 out of 5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <blockquote>"Excellent attention to detail. The kitchen and bathrooms looked fantastic after the cleaning."</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar avatar--green" aria-hidden="true">RM</span>
+              <span>Rahul M.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <div class="review-card__stars" role="img" aria-label="Rated 5 out of 5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <blockquote>"Professional experience from start to finish. Would definitely recommend them to anyone looking for home cleaning."</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar avatar--blue" aria-hidden="true">NK</span>
+              <span>Neha K.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="reviews__note reveal">Sample testimonials shown for demonstration purposes.</p>
+      </div>
+    </section>
+
+    <!-- ============ H. FREE QUOTE FORM SECTION ============ -->
+    <section class="section quote" id="quote">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-label">Free Quote</span>
+          <h2>Get Your Free Cleaning Quote</h2>
+          <p>Tell us what you need, and we'll get back to you to discuss your cleaning requirements.</p>
+        </div>
+
+        <form class="quote-card reveal" id="quote-form" novalidate>
+          <!-- Success message (hidden until valid demo submission) -->
+          <div class="form-success" id="form-success" role="status" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg>
+            <div>
+              <strong id="success-title">Thank you! Your quote request looks good.</strong>
+              <p>This is a demonstration website, so your enquiry has <strong>not</strong> been sent to a real business. In a live version, this form would securely deliver your request to the cleaning team.</p>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Customer Information</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Priya Sharma" required aria-describedby="name-error" />
+                <span class="form-error" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="e.g. +91 98765 43210" required aria-describedby="phone-error" />
+                <span class="form-error" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="optional">(optional)</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" />
+                <span class="form-error" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service Required <span class="required" aria-hidden="true">*</span></label>
+                <select id="service" name="service" required aria-describedby="service-error">
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Regular Home Cleaning">Regular Home Cleaning</option>
+                  <option value="Deep Cleaning">Deep Cleaning</option>
+                  <option value="Kitchen Cleaning">Kitchen Cleaning</option>
+                  <option value="Bathroom Cleaning">Bathroom Cleaning</option>
+                  <option value="Move-In / Move-Out Cleaning">Move-In / Move-Out Cleaning</option>
+                  <option value="Office Cleaning">Office Cleaning</option>
+                </select>
+                <span class="form-error" id="service-error" aria-live="polite"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Property Information</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="property-type">Property Type</label>
+                <select id="property-type" name="property-type">
+                  <option value="" disabled selected>Select property type</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Independent House">Independent House</option>
+                  <option value="Office">Office</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="property-size">Property Size</label>
+                <select id="property-size" name="property-size">
+                  <option value="" disabled selected>Select property size</option>
+                  <option value="Small">Small</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Large">Large</option>
+                  <option value="Not Sure">Not Sure</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="date">Preferred Cleaning Date</label>
+                <input type="date" id="date" name="date" aria-describedby="date-error" />
+                <span class="form-error" id="date-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="details">Additional Details</label>
+                <textarea id="details" name="details" rows="4" maxlength="1000" placeholder="Tell us anything else that would help — number of rooms, specific areas of focus, pets, access notes, etc."></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn--green btn--full btn--lg">Request My Free Quote</button>
+          <p class="form-note">Demo notice: this form validates your details in the browser only — no data is sent anywhere. A backend (e.g., Formspree) can be connected to receive real enquiries.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ I. CONTACT SECTION ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Contact</span>
+          <h2>Let's Make Your Space Shine</h2>
+          <p>Have a question or ready to book? Reach out — we're happy to help.</p>
+        </div>
+
+        <div class="contact__grid reveal">
+          <div class="contact-card">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3>Phone</h3>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </div>
+            <h3>Email</h3>
+            <a href="mailto:hello@brighthome.example">hello@brighthome.example</a>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Address</h3>
+            <p>Model Town, Ludhiana,<br />Punjab, India</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Model%20Town%2C%20Ludhiana%2C%20Punjab%2C%20India" target="_blank" rel="noopener" class="contact-card__map">View on Google Maps</a>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Business Hours</h3>
+            <ul class="hours-list">
+              <li><span>Mon – Fri</span><span>8:00 AM – 7:00 PM</span></li>
+              <li><span>Saturday</span><span>9:00 AM – 5:00 PM</span></li>
+              <li><span>Sunday</span><span>Closed</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contact__cta reveal">
+          <a href="tel:+919876543210" class="btn btn--outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Us
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn--green">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+          <a href="#quote" class="btn btn--primary">Get a Free Quote</a>
+        </div>
+
+        <p class="contact__note reveal">Sample contact details shown for demonstration purposes.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ J. FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo nav__logo--footer" aria-label="BrightHome Cleaning — Home">
+            <svg class="nav__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"/>
+              <path d="M5 9.5V21h14V9.5"/>
+              <path d="M16.5 3.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z" fill="currentColor" stroke="none"/>
+            </svg>
+            <span class="nav__logo-text">BrightHome <span>Cleaning</span></span>
+          </a>
+          <p class="footer__tagline">"A Cleaner Home. A Happier You."</p>
+          <p class="footer__desc">Professional, reliable, and affordable cleaning services for homes and offices — designed to give you back your time.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook (placeholder link)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram (placeholder link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Twitter (placeholder link)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" aria-label="LinkedIn (placeholder link)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.7A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Quick links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Services links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#quote" data-service="Regular Home Cleaning">Regular Home Cleaning</a></li>
+            <li><a href="#quote" data-service="Deep Cleaning">Deep Cleaning</a></li>
+            <li><a href="#quote" data-service="Kitchen Cleaning">Kitchen Cleaning</a></li>
+            <li><a href="#quote" data-service="Bathroom Cleaning">Bathroom Cleaning</a></li>
+            <li><a href="#quote" data-service="Move-In / Move-Out Cleaning">Move-In / Move-Out</a></li>
+            <li><a href="#quote" data-service="Office Cleaning">Office Cleaning</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul class="footer__contact">
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@brighthome.example">hello@brighthome.example</a></li>
+            <li>Model Town, Ludhiana, Punjab, India</li>
+            <li><a href="#quote" class="footer__quote-link">Get a Free Quote →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2025</span> BrightHome Cleaning. All rights reserved.</p>
+        <p class="footer__disclaimer">BrightHome Cleaning is a fictional business website created for portfolio demonstration purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
